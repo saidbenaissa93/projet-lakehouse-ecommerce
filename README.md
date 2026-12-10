@@ -65,3 +65,10 @@ dbt test
 ├── tables_explore.ipynb   # Exploration initiale des données (pandas)
 └── README.md
 ```
+
+## 👥 Auteurs
+
+Projet réalisé en collaboration par :
+
+- [Saïd Benaissa](https://github.com/saidbenaissa93)
+- [Mehdi Aït-Mesbah](https://github.com/mehdiaitmesbah)
