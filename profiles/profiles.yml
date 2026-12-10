@@ -1,0 +1,8 @@
+lakehouse_dbt:
+  target: local
+  outputs:
+    local:
+      type: duckdb
+      path: "{{ env_var('OLIST_DB', 'olist.duckdb') }}"
+      schema: main
+      threads: 2

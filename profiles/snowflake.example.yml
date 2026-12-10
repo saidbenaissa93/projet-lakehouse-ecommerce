@@ -1,0 +1,16 @@
+lakehouse_dbt:
+  target: dev
+  outputs:
+    dev: &cloud
+      type: snowflake
+      account: "{{ env_var('SNOWFLAKE_ACCOUNT') }}"
+      user: "{{ env_var('SNOWFLAKE_USER') }}"
+      role: "{{ env_var('SNOWFLAKE_ROLE') }}"
+      private_key_path: "{{ env_var('SNOWFLAKE_PRIVATE_KEY_PATH') }}"
+      warehouse: LAKEHOUSE_WH
+      database: LAKEHOUSE_DB
+      schema: DEV_OLIST
+      threads: 4
+    prod:
+      <<: *cloud
+      schema: MARTS

@@ -13,8 +13,7 @@ variable "snowflake_user" {
   type        = string
 }
 
-variable "snowflake_password" {
-  description = "Mot de passe Snowflake"
+variable "provisioning_role" {
+  description = "Rôle de provisionnement dédié, distinct du rôle utilisé par dbt"
   type        = string
-  sensitive   = true
 }
