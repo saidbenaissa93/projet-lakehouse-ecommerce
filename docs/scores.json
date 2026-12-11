@@ -1,0 +1,18 @@
+{
+  "source": "demo",
+  "cutoff": "2018-07-06",
+  "train": 154,
+  "evaluation": 73,
+  "excluded": 99,
+  "prevalence": 0.3698630136986301,
+  "constant": {
+    "roc_auc": 0.5,
+    "average_precision": 0.3698630136986301,
+    "brier": 0.2401453732177802
+  },
+  "logit": {
+    "roc_auc": 0.5309983896940418,
+    "average_precision": 0.3938119621651268,
+    "brier": 0.23987865399519323
+  }
+}
